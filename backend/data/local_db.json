@@ -1,0 +1,250 @@
+{
+  "tickets": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "title": "Unable to reset my account password",
+      "description": "I tried resetting my password multiple times using the forgot password page but I am not receiving any recovery email. This is blocking my work.",
+      "category": "Authentication",
+      "priority": "High",
+      "sentiment": "Frustrated",
+      "assigned_team": "Backend Team",
+      "suggested_solution": "Verify that the email service configuration is running correctly and check spam folders. If credentials are correct, check the smtp logs.",
+      "duplicate_ticket": "No",
+      "auto_reply": "Hi John, thank you for reaching out. We have logged a ticket regarding your password reset issue. Our Backend Team is currently investigating the email dispatch subsystem. You should receive a status update shortly.",
+      "status": "Open",
+      "created_at": "2026-06-18T07:27:18.918Z"
+    },
+    {
+      "id": 2,
+      "name": "Alice Smith",
+      "email": "alice.smith@example.com",
+      "title": "Payment failed but card was charged twice",
+      "description": "I was purchasing the premium subscription and got a checkout timeout error. However, my bank app shows that my card was charged twice for $49! Please refund immediately.",
+      "category": "Payment",
+      "priority": "Critical",
+      "sentiment": "Angry",
+      "assigned_team": "Backend Team",
+      "suggested_solution": "Cross-reference the transaction reference with Stripe/PayPal logs. If a duplicate payment occurred without a webhook completion, trigger a refund for the second transaction.",
+      "duplicate_ticket": "No",
+      "auto_reply": "Hello Alice, we apologize for the double transaction. Your critical ticket has been forwarded to the Backend Team with priority High/Critical. We are verifying the charge with our payment processor to initiate a refund immediately.",
+      "status": "Open",
+      "created_at": "2026-06-19T07:27:18.918Z"
+    },
+    {
+      "id": 3,
+      "name": "Bob Johnson",
+      "email": "bob.j@example.com",
+      "title": "Slow load time on database queries",
+      "description": "The analytics dashboard page is taking over 15 seconds to load. We have over 100k records now and the database seems to be throttling during search queries.",
+      "category": "Database",
+      "priority": "High",
+      "sentiment": "Neutral",
+      "assigned_team": "Database Team",
+      "suggested_solution": "Create appropriate indices on the search query columns (e.g. status, created_at) and analyze the explain plan of slow queries to optimize query execution.",
+      "duplicate_ticket": "No",
+      "auto_reply": "Hi Bob, we are analyzing the query performance on the dashboard. Your ticket is assigned to the Database Team. They will check the indexing and query execution plans to restore fast responses.",
+      "status": "In Progress",
+      "created_at": "2026-06-20T07:27:18.918Z"
+    },
+    {
+      "id": 4,
+      "name": "Charlie Brown",
+      "email": "charlie@peanuts.com",
+      "title": "Logo alignment is off on mobile browser",
+      "description": "When viewing the landing page on an iPhone 14 Pro, the main logo overlaps with the navigation menu. It works fine on desktop though.",
+      "category": "Frontend/UI",
+      "priority": "Low",
+      "sentiment": "Positive",
+      "assigned_team": "Frontend Team",
+      "suggested_solution": "Adjust the flex layout container and add responsive padding classes for mobile breakpoints to prevent overlapping with the navigation bar.",
+      "duplicate_ticket": "No",
+      "auto_reply": "Hello Charlie, thank you for reporting the UI bug. We are glad you like the product! Our Frontend Team will adjust the responsive layout styles for mobile devices in the next design update.",
+      "status": "Resolved",
+      "created_at": "2026-06-21T07:27:18.918Z"
+    },
+    {
+      "id": 5,
+      "name": "Diana Prince",
+      "email": "diana.p@justice.org",
+      "title": "SSL Certificate validation failure on api subdomain",
+      "description": "Our automation scripts are failing when calling https://api.infospark.com. It returns an SSL Handshake error. Please check if the certificate expired.",
+      "category": "Network",
+      "priority": "Critical",
+      "sentiment": "Angry",
+      "assigned_team": "DevOps Team",
+      "suggested_solution": "Renew the Let's Encrypt SSL certificate on the load balancer or ingress controller and ensure automated cron renewal script is active.",
+      "duplicate_ticket": "No",
+      "auto_reply": "Hi Diana, thank you for notifying us. The SSL handshake issue is classified as Critical and has been routed to the DevOps Team to renew/re-verify the certificate.",
+      "status": "Open",
+      "created_at": "2026-06-22T07:27:18.918Z"
+    },
+    {
+      "id": 6,
+      "name": "Emma Watson",
+      "email": "emma@hogwarts.edu",
+      "title": "SQL Injection vulnerability in search field",
+      "description": "I noticed that typing single quotes into the user search field triggers a raw SQL syntax error. This suggests the query is not parameterized and is vulnerable to injection.",
+      "category": "Security",
+      "priority": "Critical",
+      "sentiment": "Neutral",
+      "assigned_team": "Security Team",
+      "suggested_solution": "Refactor the search query in the backend controller to use parameterized queries or an ORM to properly sanitize input parameters before database execution.",
+      "duplicate_ticket": "No",
+      "auto_reply": "Hello Emma, thank you for responsibly disclosing this potential vulnerability. We have flagged this as Critical and our Security Team is patching the search inputs to ensure proper parameterization.",
+      "status": "In Progress",
+      "created_at": "2026-06-22T19:27:18.918Z"
+    },
+    {
+      "id": 7,
+      "name": "John Doe",
+      "email": "john.doe@gmail.com",
+      "title": "Unable to login after password reset",
+      "description": "I reset my account password using the forgot password option. The password reset was successful, but now I cannot log in. The system shows \"Invalid Credentials\" even though I am entering the correct password. Please help.",
+      "category": "Authentication",
+      "priority": "High",
+      "sentiment": "Frustrated",
+      "assigned_team": "Backend Team",
+      "suggested_solution": "Verify email SMTP delivery configs, reset tokens expiration, and check OAuth configs.",
+      "duplicate_ticket": "No",
+      "auto_reply": "Hi, thank you for reaching out to us. We have received your request regarding \"Unable to login after password reset\". \n\nOur intelligent router has classified this under \"Authentication\" and routed it to our \"Backend Team\". Based on your message, we have prioritized this ticket as \"High\" due to its critical nature.\n\nHere is a suggested action plan:\nVerify email SMTP delivery configs, reset tokens expiration, and check OAuth configs.\n\nOne of our representatives will contact you shortly to confirm resolution. Let us know if you have any additional information to share.",
+      "status": "Open",
+      "created_at": "2026-06-23T07:28:05.713Z"
+    },
+    {
+      "id": 8,
+      "name": "Michael Brown",
+      "email": "kavianand.2401103@srec.ac.in",
+      "title": "Website completely unusable",
+      "description": "This issue has been affecting me for 3 days. I have contacted support multiple times and nobody has responded. The website keeps crashing and I cannot complete any work. This is extremely frustrating.",
+      "category": "Network",
+      "priority": "Critical",
+      "sentiment": "Frustrated",
+      "assigned_team": "DevOps Team",
+      "suggested_solution": "Re-verify certbot nginx configuration, check load balancer target health, and renew SSL bindings.",
+      "duplicate_ticket": "No",
+      "auto_reply": "Hi, thank you for reaching out to us. We have received your request regarding \"Website completely unusable\". \n\nOur intelligent router has classified this under \"Network\" and routed it to our \"DevOps Team\". Based on your message, we have prioritized this ticket as \"Critical\" due to its critical nature.\n\nHere is a suggested action plan:\nRe-verify certbot nginx configuration, check load balancer target health, and renew SSL bindings.\n\nOne of our representatives will contact you shortly to confirm resolution. Let us know if you have any additional information to share.",
+      "status": "Resolved",
+      "created_at": "2026-06-23T07:29:38.816Z"
+    },
+    {
+      "id": 9,
+      "name": "Alex Kumar",
+      "email": "kavianand.2401103@srec.ac.in",
+      "title": "Submit button not working on profile page",
+      "description": "When I edit my profile information and click the Save button, nothing happens. No error message is displayed and the changes are not saved.",
+      "category": "Frontend/UI",
+      "priority": "Low",
+      "sentiment": "Neutral",
+      "assigned_team": "Frontend Team",
+      "suggested_solution": "Fix CSS layout overlapping utilizing flexible box alignments and standard Tailwind media query screen breakpoints.",
+      "duplicate_ticket": "No",
+      "auto_reply": "Hi, thank you for reaching out to us. We have received your request regarding \"Submit button not working on profile page\". \n\nOur intelligent router has classified this under \"Frontend/UI\" and routed it to our \"Frontend Team\". Based on your message, we have prioritized this ticket as \"Low\" due to its critical nature.\n\nHere is a suggested action plan:\nFix CSS layout overlapping utilizing flexible box alignments and standard Tailwind media query screen breakpoints.\n\nOne of our representatives will contact you shortly to confirm resolution. Let us know if you have any additional information to share.",
+      "status": "Open",
+      "created_at": "2026-06-23T07:34:20.530Z"
+    },
+    {
+      "id": 10,
+      "name": "Sarah Wilson",
+      "email": "kavianand.2401103@srec.ac.in",
+      "title": "Payment deducted but order not created",
+      "description": "I completed payment through UPI and the amount was deducted from my bank account. However, no order confirmation was received and the order is not visible in my account history.",
+      "category": "Payment",
+      "priority": "Critical",
+      "sentiment": "Neutral",
+      "assigned_team": "Backend Team",
+      "suggested_solution": "Check Stripe webhook signatures and double check gateway transaction records for dual requests.",
+      "duplicate_ticket": "No",
+      "auto_reply": "Hi, thank you for reaching out to us. We have received your request regarding \"Payment deducted but order not created\". \n\nOur intelligent router has classified this under \"Payment\" and routed it to our \"Backend Team\". Based on your message, we have prioritized this ticket as \"Critical\" due to its critical nature.\n\nHere is a suggested action plan:\nCheck Stripe webhook signatures and double check gateway transaction records for dual requests.\n\nOne of our representatives will contact you shortly to confirm resolution. Let us know if you have any additional information to share.",
+      "status": "Open",
+      "created_at": "2026-06-23T07:41:20.276Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": 1,
+      "ticket_id": 1,
+      "action": "Ticket created and analyzed by AI",
+      "updated_at": "2026-06-18T07:27:18.918Z"
+    },
+    {
+      "id": 2,
+      "ticket_id": 2,
+      "action": "Ticket created and analyzed by AI",
+      "updated_at": "2026-06-19T07:27:18.918Z"
+    },
+    {
+      "id": 3,
+      "ticket_id": 3,
+      "action": "Ticket created and analyzed by AI",
+      "updated_at": "2026-06-20T07:27:18.918Z"
+    },
+    {
+      "id": 4,
+      "ticket_id": 3,
+      "action": "Status updated to In Progress by Admin",
+      "updated_at": "2026-06-21T07:27:18.918Z"
+    },
+    {
+      "id": 5,
+      "ticket_id": 4,
+      "action": "Ticket created and analyzed by AI",
+      "updated_at": "2026-06-21T07:27:18.918Z"
+    },
+    {
+      "id": 6,
+      "ticket_id": 4,
+      "action": "Status updated to Resolved by Admin",
+      "updated_at": "2026-06-22T07:27:18.918Z"
+    },
+    {
+      "id": 7,
+      "ticket_id": 5,
+      "action": "Ticket created and analyzed by AI",
+      "updated_at": "2026-06-22T07:27:18.918Z"
+    },
+    {
+      "id": 8,
+      "ticket_id": 6,
+      "action": "Ticket created and analyzed by AI",
+      "updated_at": "2026-06-22T19:27:18.918Z"
+    },
+    {
+      "id": 9,
+      "ticket_id": 6,
+      "action": "Status updated to In Progress by Admin",
+      "updated_at": "2026-06-22T21:27:18.918Z"
+    },
+    {
+      "id": 10,
+      "ticket_id": 7,
+      "action": "Ticket created and analyzed by AI",
+      "updated_at": "2026-06-23T07:28:05.713Z"
+    },
+    {
+      "id": 11,
+      "ticket_id": 8,
+      "action": "Ticket created and analyzed by AI",
+      "updated_at": "2026-06-23T07:29:38.817Z"
+    },
+    {
+      "id": 12,
+      "ticket_id": 9,
+      "action": "Ticket created and analyzed by AI",
+      "updated_at": "2026-06-23T07:34:20.531Z"
+    },
+    {
+      "id": 13,
+      "ticket_id": 8,
+      "action": "Status updated to Resolved by Admin",
+      "updated_at": "2026-06-23T07:39:54.296Z"
+    },
+    {
+      "id": 14,
+      "ticket_id": 10,
+      "action": "Ticket created and analyzed by AI",
+      "updated_at": "2026-06-23T07:41:20.276Z"
+    }
+  ]
+}

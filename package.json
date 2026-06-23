@@ -1,0 +1,18 @@
+{
+  "name": "ai-support-ticket-intelligence",
+  "version": "1.0.0",
+  "description": "AI Support Ticket Intelligence and Resolution Assistant",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "node backend/src/server.js",
+    "backend-dev": "npm run dev --prefix backend",
+    "frontend-dev": "npm run dev --prefix frontend"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
